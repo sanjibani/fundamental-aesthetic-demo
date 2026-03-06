@@ -32,7 +32,7 @@ export default function Hero() {
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start slide-up-delay-3 fade-in">
                         <Link
-                            href="#contact"
+                            href="/book-consultation"
                             className="bg-brand-primary hover:bg-white text-white hover:text-brand-text px-8 py-4 rounded-sm font-medium transition-all duration-300 tracking-wide shadow-lg border border-transparent hover:border-white"
                         >
                             Book Your Consultation

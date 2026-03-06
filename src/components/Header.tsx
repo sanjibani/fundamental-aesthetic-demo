@@ -59,7 +59,7 @@ export default function Header() {
 
                     {/* CTA Button */}
                     <div className="hidden lg:block">
-                        <Link href="#contact" className="bg-brand-primary hover:bg-brand-primary/90 text-white px-6 py-2.5 rounded-sm font-medium transition-all duration-300 transform hover:scale-105 shadow-md">
+                        <Link href="/book-consultation" className="bg-brand-primary hover:bg-brand-primary/90 text-white px-6 py-2.5 rounded-sm font-medium transition-all duration-300 transform hover:scale-105 shadow-md">
                             Book Consultation
                         </Link>
                     </div>
@@ -81,7 +81,7 @@ export default function Header() {
                     <Link href="#treatments" className="text-brand-text py-2 border-b border-gray-50 flex justify-between items-center">Treatments</Link>
                     <Link href="#conditions" className="text-brand-text py-2 border-b border-gray-50 flex justify-between items-center">Conditions</Link>
                     <Link href="#about" className="text-brand-text py-2 border-b border-gray-50 flex justify-between items-center">About Us</Link>
-                    <Link href="#contact" className="bg-brand-primary text-white text-center py-3 rounded-sm font-medium mt-4">
+                    <Link href="/book-consultation" className="bg-brand-primary text-white text-center py-3 rounded-sm font-medium mt-4">
                         Book Consultation
                     </Link>
                 </div>
